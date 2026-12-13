@@ -8,7 +8,7 @@
 ![Popular Movies](img/popularmovies1.png)
 
 ### 3. Popular Movies 2
-![Popular Movies](img/popularmovie2s.png)
+![Popular Movies](img/popularmovies2.png)
 
 ### 4. Romance 1
 ![Romance](img/romancemovies1.png)
